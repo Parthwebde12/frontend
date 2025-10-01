@@ -1,0 +1,153 @@
+/* --- Text Styles --- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9fafb;
+  color: #333;
+}
+
+h1, h2 {
+  color: #2563eb;
+}
+
+.text-demo {
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  word-spacing: 3px;
+  text-align: justify;
+  text-transform: capitalize;
+}
+
+.highlight {
+  background: yellow;
+  font-weight: bold;
+}
+
+/* --- Box Model --- */
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 3px solid #2563eb;
+  margin: 15px;
+  background: #e0f2fe;
+  border-radius: 8px;
+}
+
+/* --- Backgrounds --- */
+.bg-demo {
+  width: 300px;
+  height: 100px;
+  background: linear-gradient(to right, #2563eb, #9333ea);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Lists --- */
+.custom-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+/* --- Tables --- */
+.styled-table {
+  border-collapse: collapse;
+  width: 50%;
+}
+.styled-table th, .styled-table td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+.styled-table th {
+  background: #2563eb;
+  color: white;
+}
+
+/* --- Forms --- */
+.form-demo input, .form-demo button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.form-demo button {
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+.form-demo button:hover {
+  background: #1e40af;
+}
+
+/* --- Flexbox --- */
+.flex-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.flex-item {
+  background: #60a5fa;
+  color: white;
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+}
+
+/* --- Grid --- */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.grid-item {
+  background: #9333ea;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* --- Position --- */
+.position-box {
+  width: 100px;
+  height: 50px;
+  background: #facc15;
+  margin: 10px;
+}
+.relative {
+  position: relative;
+  left: 20px;
+}
+.absolute {
+  position: absolute;
+  top: 200px;
+  left: 200px;
+}
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+}
+.sticky {
+  position: sticky;
+  top: 0;
+}
+
+/* --- Animation --- */
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0); }
+}
+.animate-box {
+  width: 100px;
+  height: 100px;
+  background: #ef4444;
+  margin: 20px 0;
+  animation: bounce 2s infinite;
+}
